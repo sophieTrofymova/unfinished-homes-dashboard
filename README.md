@@ -13,7 +13,7 @@ An interactive Streamlit dashboard for council planning teams and the Department
 ![Data](https://img.shields.io/badge/data-CC%20BY--SA%204.0-2E7D32)
 
 <!-- After deploying, replace the link below with your app's URL -->
-**[▶ Open the live app](https://your-app-name.streamlit.app)**
+**[▶ Open the live app](https://unfinished-homes-dashboard.streamlit.app/)**
 
 </div>
 
