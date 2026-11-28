@@ -1,0 +1,8 @@
+# Author: Sofiia.Trofymova
+[theme]
+base = "dark"
+primaryColor = "#F2B84B"
+backgroundColor = "#08140F"
+secondaryBackgroundColor = "#12261D"
+textColor = "#E8F1EC"
+font = "sans serif"
