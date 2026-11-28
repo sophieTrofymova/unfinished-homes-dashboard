@@ -138,28 +138,6 @@ Check the analysis module without Streamlit:
 python housing_analysis.py
 ```
 
-Deploy it online: see **[DEPLOY.md](DEPLOY.md)**.
-
----
-
-## Project structure
-
-```
-├── app.py                          # dashboard layout, widgets and charts
-├── housing_analysis.py             # all analysis logic (no Streamlit)
-├── CA3_Supporting_Notebook.ipynb   # analysis, leakage check and verification
-├── data/
-│   └── unfinished_housing_survey_2017.csv
-├── images/                         # charts used in this README
-├── .streamlit/
-│   └── config.toml                 # dark green theme
-├── requirements.txt
-├── DEPLOY.md                       # how to put the app online
-└── AI_DECLARATION.md
-```
-
----
-
 ## Data
 
 - **Source:** [Unfinished Housing Survey 2017](https://data.gov.ie/dataset/unfinished-housing-survey-2017), Department of Housing, Local Government and Heritage (data.gov.ie)
@@ -192,12 +170,3 @@ Deploy it online: see **[DEPLOY.md](DEPLOY.md)**.
 - Model accuracy is modest: suitable for confirming patterns, not for judging individual estates.
 - No location, financial or demand data; the results show associations, not causes.
 
----
-
-<div align="center">
-
-**Sofiia Trofymova** · DATB08014 Big Data Mining and Analysis
-
-Built on the regression and decision tree from my CA2 project. See [AI_DECLARATION.md](AI_DECLARATION.md) for how AI tools were used.
-
-</div>
